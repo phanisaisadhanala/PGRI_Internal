@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Audubon-Kappa 345kV L-1000
+Date: 09/30/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         693 A
+Thermal Rating (MW):             414.1 MW
+Conductor Thermal Limit:         900 A
+Derate Factor:                   0.75
+
+[END]

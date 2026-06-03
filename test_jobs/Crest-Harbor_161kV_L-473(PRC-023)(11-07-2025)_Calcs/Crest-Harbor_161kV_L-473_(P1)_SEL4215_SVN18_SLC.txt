@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Crest-Harbor 161kV L-473
+Date: 11/07/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1005 A
+Thermal Rating (MW):             280.2 MW
+Conductor Thermal Limit:         1300 A
+Derate Factor:                   0.75
+
+[END]

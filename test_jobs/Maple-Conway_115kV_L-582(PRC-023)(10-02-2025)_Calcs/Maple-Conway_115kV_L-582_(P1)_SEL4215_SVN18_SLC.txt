@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Maple-Conway 115kV L-582
+Date: 10/02/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         598 A
+Thermal Rating (MW):             119.1 MW
+Conductor Thermal Limit:         1100 A
+Derate Factor:                   0.75
+
+[END]

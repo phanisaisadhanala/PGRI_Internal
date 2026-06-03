@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Ridge-Beacon 115kV L-1140
+Date: 08/06/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1380 A
+Thermal Rating (MW):             274.9 MW
+Conductor Thermal Limit:         2000 A
+Derate Factor:                   0.75
+
+[END]

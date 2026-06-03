@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Iron-Theta 230kV L-685
+Date: 08/14/2025
+Relay Port: P2
+
+Safe Load Current (SLC):         823 A
+Thermal Rating (MW):             327.9 MW
+Conductor Thermal Limit:         1100 A
+Derate Factor:                   0.75
+
+[END]

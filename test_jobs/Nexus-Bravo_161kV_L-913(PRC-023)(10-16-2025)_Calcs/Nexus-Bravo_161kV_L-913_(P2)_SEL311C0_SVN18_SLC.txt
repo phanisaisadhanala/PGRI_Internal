@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Nexus-Bravo 161kV L-913
+Date: 10/16/2025
+Relay Port: P2
+
+Safe Load Current (SLC):         1418 A
+Thermal Rating (MW):             395.4 MW
+Conductor Thermal Limit:         1957 A
+Derate Factor:                   0.75
+
+[END]

@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Prism-Cedar 161kV L-1163
+Date: 08/09/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         642 A
+Thermal Rating (MW):             179.0 MW
+Conductor Thermal Limit:         1000 A
+Derate Factor:                   0.75
+
+[END]

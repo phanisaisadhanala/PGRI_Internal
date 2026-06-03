@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Summit-Bravo 230kV L-480
+Date: 10/30/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         635 A
+Thermal Rating (MW):             253.0 MW
+Conductor Thermal Limit:         1100 A
+Derate Factor:                   0.75
+
+[END]

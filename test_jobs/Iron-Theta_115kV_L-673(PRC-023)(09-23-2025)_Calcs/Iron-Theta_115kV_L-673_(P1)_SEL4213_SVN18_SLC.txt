@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Iron-Theta 115kV L-673
+Date: 09/23/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         615 A
+Thermal Rating (MW):             122.5 MW
+Conductor Thermal Limit:         1000 A
+Derate Factor:                   0.75
+
+[END]

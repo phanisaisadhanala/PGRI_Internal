@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Kappa-Bravo 345kV L-1031
+Date: 09/06/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1446 A
+Thermal Rating (MW):             864.0 MW
+Conductor Thermal Limit:         2000 A
+Derate Factor:                   0.75
+
+[END]

@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Harbor-Summit 115kV L-491
+Date: 09/14/2025
+Relay Port: P2
+
+Safe Load Current (SLC):         616 A
+Thermal Rating (MW):             122.7 MW
+Conductor Thermal Limit:         1200 A
+Derate Factor:                   0.75
+
+[END]

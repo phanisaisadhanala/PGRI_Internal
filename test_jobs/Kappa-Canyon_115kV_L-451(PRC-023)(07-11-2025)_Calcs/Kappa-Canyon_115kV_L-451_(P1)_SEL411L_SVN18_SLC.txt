@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Kappa-Canyon 115kV L-451
+Date: 07/11/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         431 A
+Thermal Rating (MW):             85.8 MW
+Conductor Thermal Limit:         800 A
+Derate Factor:                   0.75
+
+[END]

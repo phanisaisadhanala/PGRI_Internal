@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Iron-Titan 345kV L-316
+Date: 09/06/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         696 A
+Thermal Rating (MW):             415.9 MW
+Conductor Thermal Limit:         1300 A
+Derate Factor:                   0.75
+
+[END]

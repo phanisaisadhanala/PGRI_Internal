@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Nexus-Falcon 161kV L-385
+Date: 08/19/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         564 A
+Thermal Rating (MW):             157.3 MW
+Conductor Thermal Limit:         800 A
+Derate Factor:                   0.75
+
+[END]

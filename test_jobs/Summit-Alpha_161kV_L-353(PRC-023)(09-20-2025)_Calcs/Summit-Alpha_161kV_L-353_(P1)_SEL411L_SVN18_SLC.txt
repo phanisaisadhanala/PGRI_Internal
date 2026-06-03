@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Summit-Alpha 161kV L-353
+Date: 09/20/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1210 A
+Thermal Rating (MW):             337.4 MW
+Conductor Thermal Limit:         1800 A
+Derate Factor:                   0.75
+
+[END]

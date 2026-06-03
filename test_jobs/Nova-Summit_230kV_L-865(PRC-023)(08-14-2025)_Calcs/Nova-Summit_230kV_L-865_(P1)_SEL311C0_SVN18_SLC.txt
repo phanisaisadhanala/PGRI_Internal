@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Nova-Summit 230kV L-865
+Date: 08/14/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1680 A
+Thermal Rating (MW):             669.2 MW
+Conductor Thermal Limit:         2000 A
+Derate Factor:                   0.75
+
+[END]

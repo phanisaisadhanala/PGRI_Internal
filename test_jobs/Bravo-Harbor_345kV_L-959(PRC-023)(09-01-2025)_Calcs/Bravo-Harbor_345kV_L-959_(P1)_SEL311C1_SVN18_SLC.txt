@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Bravo-Harbor 345kV L-959
+Date: 09/01/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1050 A
+Thermal Rating (MW):             627.4 MW
+Conductor Thermal Limit:         1800 A
+Derate Factor:                   0.75
+
+[END]

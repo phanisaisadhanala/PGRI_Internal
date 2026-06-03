@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Nexus-Maple 115kV L-448
+Date: 11/07/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1370 A
+Thermal Rating (MW):             272.9 MW
+Conductor Thermal Limit:         2000 A
+Derate Factor:                   0.75
+
+[END]

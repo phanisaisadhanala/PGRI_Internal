@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Summit-Omega 115kV L-878
+Date: 07/11/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         682 A
+Thermal Rating (MW):             135.8 MW
+Conductor Thermal Limit:         1300 A
+Derate Factor:                   0.75
+
+[END]

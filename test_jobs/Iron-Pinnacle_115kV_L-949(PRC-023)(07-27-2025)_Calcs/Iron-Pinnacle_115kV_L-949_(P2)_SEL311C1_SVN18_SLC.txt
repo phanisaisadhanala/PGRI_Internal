@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Iron-Pinnacle 115kV L-949
+Date: 07/27/2025
+Relay Port: P2
+
+Safe Load Current (SLC):         1081 A
+Thermal Rating (MW):             215.3 MW
+Conductor Thermal Limit:         1300 A
+Derate Factor:                   0.75
+
+[END]

@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Titan-Pinnacle 115kV L-834
+Date: 10/01/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         551 A
+Thermal Rating (MW):             109.7 MW
+Conductor Thermal Limit:         900 A
+Derate Factor:                   0.75
+
+[END]

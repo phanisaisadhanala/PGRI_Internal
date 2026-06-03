@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Omega-Bravo 115kV L-870
+Date: 10/11/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         535 A
+Thermal Rating (MW):             106.6 MW
+Conductor Thermal Limit:         900 A
+Derate Factor:                   0.75
+
+[END]

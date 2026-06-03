@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Gamma-Falcon 345kV L-935
+Date: 08/12/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1274 A
+Thermal Rating (MW):             761.3 MW
+Conductor Thermal Limit:         2000 A
+Derate Factor:                   0.75
+
+[END]

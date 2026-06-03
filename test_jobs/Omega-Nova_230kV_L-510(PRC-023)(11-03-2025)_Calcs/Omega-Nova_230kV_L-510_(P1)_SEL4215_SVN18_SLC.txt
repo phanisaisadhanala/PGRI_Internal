@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Omega-Nova 230kV L-510
+Date: 11/03/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1658 A
+Thermal Rating (MW):             660.5 MW
+Conductor Thermal Limit:         2000 A
+Derate Factor:                   0.75
+
+[END]

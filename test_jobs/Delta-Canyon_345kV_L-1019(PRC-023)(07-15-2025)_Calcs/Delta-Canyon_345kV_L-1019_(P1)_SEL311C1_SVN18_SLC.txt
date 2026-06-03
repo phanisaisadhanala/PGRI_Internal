@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Delta-Canyon 345kV L-1019
+Date: 07/15/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1216 A
+Thermal Rating (MW):             726.6 MW
+Conductor Thermal Limit:         1500 A
+Derate Factor:                   0.75
+
+[END]

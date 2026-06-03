@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Nova-Gamma 161kV L-1125
+Date: 09/05/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         597 A
+Thermal Rating (MW):             166.5 MW
+Conductor Thermal Limit:         800 A
+Derate Factor:                   0.75
+
+[END]

@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Harbor-Maple 230kV L-681
+Date: 07/22/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1191 A
+Thermal Rating (MW):             474.4 MW
+Conductor Thermal Limit:         1800 A
+Derate Factor:                   0.75
+
+[END]

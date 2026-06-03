@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Pinnacle-Harbor 161kV L-526
+Date: 08/19/2025
+Relay Port: P2
+
+Safe Load Current (SLC):         1032 A
+Thermal Rating (MW):             287.8 MW
+Conductor Thermal Limit:         1600 A
+Derate Factor:                   0.75
+
+[END]

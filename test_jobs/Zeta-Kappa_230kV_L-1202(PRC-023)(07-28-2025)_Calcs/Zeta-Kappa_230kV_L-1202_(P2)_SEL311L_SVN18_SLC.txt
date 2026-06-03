@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Zeta-Kappa 230kV L-1202
+Date: 07/28/2025
+Relay Port: P2
+
+Safe Load Current (SLC):         1473 A
+Thermal Rating (MW):             586.8 MW
+Conductor Thermal Limit:         1957 A
+Derate Factor:                   0.75
+
+[END]

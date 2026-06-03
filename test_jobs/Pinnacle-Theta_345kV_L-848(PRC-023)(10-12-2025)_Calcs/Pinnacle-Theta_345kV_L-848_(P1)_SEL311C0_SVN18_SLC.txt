@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Pinnacle-Theta 345kV L-848
+Date: 10/12/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         712 A
+Thermal Rating (MW):             425.4 MW
+Conductor Thermal Limit:         900 A
+Derate Factor:                   0.75
+
+[END]

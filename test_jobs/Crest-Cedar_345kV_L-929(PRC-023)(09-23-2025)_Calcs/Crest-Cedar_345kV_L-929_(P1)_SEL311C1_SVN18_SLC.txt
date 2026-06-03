@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Crest-Cedar 345kV L-929
+Date: 09/23/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1080 A
+Thermal Rating (MW):             645.3 MW
+Conductor Thermal Limit:         1600 A
+Derate Factor:                   0.75
+
+[END]

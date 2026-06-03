@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Iron-Gamma 230kV L-312
+Date: 08/15/2025
+Relay Port: P2
+
+Safe Load Current (SLC):         426 A
+Thermal Rating (MW):             169.7 MW
+Conductor Thermal Limit:         800 A
+Derate Factor:                   0.75
+
+[END]

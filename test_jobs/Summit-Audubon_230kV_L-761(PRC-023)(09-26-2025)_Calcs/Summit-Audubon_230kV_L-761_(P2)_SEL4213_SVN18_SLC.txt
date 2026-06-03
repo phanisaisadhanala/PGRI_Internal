@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Summit-Audubon 230kV L-761
+Date: 09/26/2025
+Relay Port: P2
+
+Safe Load Current (SLC):         884 A
+Thermal Rating (MW):             352.2 MW
+Conductor Thermal Limit:         1200 A
+Derate Factor:                   0.75
+
+[END]

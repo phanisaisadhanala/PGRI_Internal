@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Pinnacle-Gamma 345kV L-687
+Date: 10/01/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1108 A
+Thermal Rating (MW):             662.1 MW
+Conductor Thermal Limit:         1600 A
+Derate Factor:                   0.75
+
+[END]

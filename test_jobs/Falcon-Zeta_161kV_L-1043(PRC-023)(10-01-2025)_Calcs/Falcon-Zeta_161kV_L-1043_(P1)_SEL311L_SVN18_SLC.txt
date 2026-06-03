@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Falcon-Zeta 161kV L-1043
+Date: 10/01/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         768 A
+Thermal Rating (MW):             214.2 MW
+Conductor Thermal Limit:         1000 A
+Derate Factor:                   0.75
+
+[END]

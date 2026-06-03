@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Beacon-Conway 345kV L-325
+Date: 07/26/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         464 A
+Thermal Rating (MW):             277.3 MW
+Conductor Thermal Limit:         900 A
+Derate Factor:                   0.75
+
+[END]

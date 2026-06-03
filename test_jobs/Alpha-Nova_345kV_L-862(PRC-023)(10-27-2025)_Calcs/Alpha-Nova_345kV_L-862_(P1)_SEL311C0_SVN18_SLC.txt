@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Alpha-Nova 345kV L-862
+Date: 10/27/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1398 A
+Thermal Rating (MW):             835.4 MW
+Conductor Thermal Limit:         1957 A
+Derate Factor:                   0.75
+
+[END]

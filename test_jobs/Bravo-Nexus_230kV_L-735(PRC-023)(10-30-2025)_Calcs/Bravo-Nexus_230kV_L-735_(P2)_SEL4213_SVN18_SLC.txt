@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Bravo-Nexus 230kV L-735
+Date: 10/30/2025
+Relay Port: P2
+
+Safe Load Current (SLC):         880 A
+Thermal Rating (MW):             350.6 MW
+Conductor Thermal Limit:         1200 A
+Derate Factor:                   0.75
+
+[END]

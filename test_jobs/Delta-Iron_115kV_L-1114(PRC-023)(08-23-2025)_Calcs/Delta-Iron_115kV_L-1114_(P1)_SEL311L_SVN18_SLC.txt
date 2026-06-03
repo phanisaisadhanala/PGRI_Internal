@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Delta-Iron 115kV L-1114
+Date: 08/23/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1076 A
+Thermal Rating (MW):             214.3 MW
+Conductor Thermal Limit:         2000 A
+Derate Factor:                   0.75
+
+[END]

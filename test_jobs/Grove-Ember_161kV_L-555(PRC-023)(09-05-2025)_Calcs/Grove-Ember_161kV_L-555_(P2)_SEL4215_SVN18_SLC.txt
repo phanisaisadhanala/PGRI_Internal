@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Grove-Ember 161kV L-555
+Date: 09/05/2025
+Relay Port: P2
+
+Safe Load Current (SLC):         1114 A
+Thermal Rating (MW):             310.6 MW
+Conductor Thermal Limit:         1500 A
+Derate Factor:                   0.75
+
+[END]

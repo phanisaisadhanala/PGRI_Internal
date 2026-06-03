@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Beacon-Canyon 161kV L-708
+Date: 07/15/2025
+Relay Port: P2
+
+Safe Load Current (SLC):         602 A
+Thermal Rating (MW):             167.9 MW
+Conductor Thermal Limit:         800 A
+Derate Factor:                   0.75
+
+[END]

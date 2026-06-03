@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Ember-Sigma 115kV L-806
+Date: 08/30/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         414 A
+Thermal Rating (MW):             82.5 MW
+Conductor Thermal Limit:         800 A
+Derate Factor:                   0.75
+
+[END]

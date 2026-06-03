@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Ember-Audubon 230kV L-578
+Date: 09/03/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         896 A
+Thermal Rating (MW):             356.9 MW
+Conductor Thermal Limit:         1500 A
+Derate Factor:                   0.75
+
+[END]

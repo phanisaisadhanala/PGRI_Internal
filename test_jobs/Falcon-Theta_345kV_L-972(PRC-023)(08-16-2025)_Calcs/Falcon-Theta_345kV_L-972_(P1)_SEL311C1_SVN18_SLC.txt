@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Falcon-Theta 345kV L-972
+Date: 08/16/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         579 A
+Thermal Rating (MW):             346.0 MW
+Conductor Thermal Limit:         800 A
+Derate Factor:                   0.75
+
+[END]

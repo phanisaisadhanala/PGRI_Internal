@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Prism-Alpha 115kV L-450
+Date: 11/01/2025
+Relay Port: P2
+
+Safe Load Current (SLC):         812 A
+Thermal Rating (MW):             161.7 MW
+Conductor Thermal Limit:         1200 A
+Derate Factor:                   0.75
+
+[END]

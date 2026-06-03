@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Falcon-Kappa 230kV L-1066
+Date: 11/01/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         666 A
+Thermal Rating (MW):             265.3 MW
+Conductor Thermal Limit:         900 A
+Derate Factor:                   0.75
+
+[END]

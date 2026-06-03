@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Maple-Iron 115kV L-550
+Date: 11/02/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1052 A
+Thermal Rating (MW):             209.5 MW
+Conductor Thermal Limit:         1600 A
+Derate Factor:                   0.75
+
+[END]

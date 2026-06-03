@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Bravo-Cedar 345kV L-1025
+Date: 11/06/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         696 A
+Thermal Rating (MW):             415.9 MW
+Conductor Thermal Limit:         1300 A
+Derate Factor:                   0.75
+
+[END]

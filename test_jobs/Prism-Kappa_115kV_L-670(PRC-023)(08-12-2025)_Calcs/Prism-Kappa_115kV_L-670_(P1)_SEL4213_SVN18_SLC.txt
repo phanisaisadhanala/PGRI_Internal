@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Prism-Kappa 115kV L-670
+Date: 08/12/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1574 A
+Thermal Rating (MW):             313.5 MW
+Conductor Thermal Limit:         2000 A
+Derate Factor:                   0.75
+
+[END]

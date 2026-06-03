@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Conway-Zeta 345kV L-430
+Date: 11/05/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         705 A
+Thermal Rating (MW):             421.3 MW
+Conductor Thermal Limit:         1100 A
+Derate Factor:                   0.75
+
+[END]

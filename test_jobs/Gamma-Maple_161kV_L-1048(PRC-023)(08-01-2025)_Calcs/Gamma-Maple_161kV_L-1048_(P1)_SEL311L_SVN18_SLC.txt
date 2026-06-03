@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Gamma-Maple 161kV L-1048
+Date: 08/01/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         794 A
+Thermal Rating (MW):             221.4 MW
+Conductor Thermal Limit:         1100 A
+Derate Factor:                   0.75
+
+[END]

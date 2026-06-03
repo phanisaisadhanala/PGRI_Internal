@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Alpha-Falcon 230kV L-858
+Date: 09/20/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         671 A
+Thermal Rating (MW):             267.3 MW
+Conductor Thermal Limit:         800 A
+Derate Factor:                   0.75
+
+[END]

@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Alpha-Zeta 230kV L-660
+Date: 10/20/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         1244 A
+Thermal Rating (MW):             495.6 MW
+Conductor Thermal Limit:         1500 A
+Derate Factor:                   0.75
+
+[END]

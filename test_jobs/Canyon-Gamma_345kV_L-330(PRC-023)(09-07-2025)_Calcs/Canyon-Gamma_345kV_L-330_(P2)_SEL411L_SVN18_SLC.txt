@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Canyon-Gamma 345kV L-330
+Date: 09/07/2025
+Relay Port: P2
+
+Safe Load Current (SLC):         1119 A
+Thermal Rating (MW):             668.6 MW
+Conductor Thermal Limit:         2000 A
+Derate Factor:                   0.75
+
+[END]

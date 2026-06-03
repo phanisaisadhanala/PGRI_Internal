@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Sigma-Pinnacle 161kV L-826
+Date: 08/21/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         883 A
+Thermal Rating (MW):             246.2 MW
+Conductor Thermal Limit:         1300 A
+Derate Factor:                   0.75
+
+[END]

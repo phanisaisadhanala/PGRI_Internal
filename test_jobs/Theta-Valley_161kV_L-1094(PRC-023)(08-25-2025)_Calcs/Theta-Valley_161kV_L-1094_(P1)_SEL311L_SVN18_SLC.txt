@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Theta-Valley 161kV L-1094
+Date: 08/25/2025
+Relay Port: P1
+
+Safe Load Current (SLC):         585 A
+Thermal Rating (MW):             163.1 MW
+Conductor Thermal Limit:         900 A
+Derate Factor:                   0.75
+
+[END]

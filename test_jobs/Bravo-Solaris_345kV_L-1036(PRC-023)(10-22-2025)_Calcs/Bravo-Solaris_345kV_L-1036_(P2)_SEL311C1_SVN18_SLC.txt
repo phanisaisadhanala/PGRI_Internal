@@ -1,0 +1,11 @@
+LINE SAFE LOAD CURRENT FILE
+Line: Bravo-Solaris 345kV L-1036
+Date: 10/22/2025
+Relay Port: P2
+
+Safe Load Current (SLC):         1121 A
+Thermal Rating (MW):             669.8 MW
+Conductor Thermal Limit:         2000 A
+Derate Factor:                   0.75
+
+[END]
