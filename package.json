@@ -1,6 +1,6 @@
 {
   "name": "pgri",
-  "version": "1.1.4",
+  "version": "1.0.0",
   "description": "PGRI-PhasorGrid Relay Intelligence",
   "main": "main.js",
   "author": {
@@ -79,7 +79,7 @@
     "publish": {
       "provider": "github",
       "owner":    "phanisaisadhanala",
-      "repo":     "Compliance_Checker",
+      "repo":     "PGRI_INTERNAL",
       "releaseType": "release"
     }
   }
